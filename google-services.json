@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "417262410315",
+    "project_id": "iic-stock-management",
+    "storage_bucket": "iic-stock-management.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417262410315:android:6fada28db135cdd23e0bce",
+        "android_client_info": {
+          "package_name": "com.iic.stock"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFbFB8dwsMbXk4cewkGjHUH639cKjTIQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
