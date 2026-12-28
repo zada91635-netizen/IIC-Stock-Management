@@ -30,6 +30,10 @@ jobs:
           mkdir IIC_Android_APK_Project
           unzip IIC_Android_APK_Project.zip -d IIC_Android_APK_Project
 
+      - name: Get SHA1 Fingerprint
+        working-directory: IIC_Android_APK_Project
+        run: gradle signingReport
+
       - name: Build APK
         working-directory: IIC_Android_APK_Project
         run: gradle assembleDebug
